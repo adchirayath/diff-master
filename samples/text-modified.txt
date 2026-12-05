@@ -1,0 +1,16 @@
+# Release Notes - v1.1.0
+
+Welcome to the v1.1.0 update of TaskFlow!
+This version includes core project management features and performance improvements.
+
+## Features
+- Create, edit, and assign tasks
+- Set due dates, priorities, and custom labels
+- Export reports to CSV and JSON formats
+- Real-time desktop and email notifications
+- Keyboard shortcuts for quick navigation
+
+## Known Issues
+- Large CSV exports may take up to 3 seconds.
+
+Thank you for using TaskFlow!

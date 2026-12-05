@@ -1,0 +1,16 @@
+# Release Notes - v1.0.0
+
+Welcome to the initial release of TaskFlow.
+This version includes core project management features.
+
+## Features
+- Create and assign tasks
+- Set due dates and priorities
+- Export reports to CSV format
+- Basic email notifications
+
+## Known Issues
+- Dark mode toggle resets on page refresh.
+- Large CSV exports may take up to 10 seconds.
+
+Thank you for using TaskFlow!

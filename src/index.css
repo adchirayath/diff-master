@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-surface-muted: #f1f5f9;
+    --bg-elevated: #ffffff;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+
+    --border-subtle: #e2e8f0;
+    --border-strong: #cbd5e1;
+
+    --diff-add-bg: rgba(34, 197, 94, 0.14);
+    --diff-add-bg-inline: rgba(34, 197, 94, 0.34);
+    --diff-del-bg: rgba(239, 68, 68, 0.14);
+    --diff-del-bg-inline: rgba(239, 68, 68, 0.34);
+    --diff-mod-bg: rgba(245, 158, 11, 0.14);
+
+    --tooltip-bg: #0a0a0a;
+    --tooltip-fg: #ffffff;
+
+    --btn-primary-bg: #0284c7;
+    --btn-primary-fg: #ffffff;
+  }
+
+  .dark {
+    --bg-canvas: #000000;
+    --bg-surface: #000000;
+    --bg-surface-muted: #0a0a0a;
+    --bg-elevated: #0a0a0a;
+
+    --text-primary: #ffffff;
+    --text-secondary: #e5e5e5;
+    --text-muted: #a3a3a3;
+
+    --border-subtle: #1f1f1f;
+    --border-strong: #333333;
+
+    --diff-add-bg: rgba(34, 197, 94, 0.16);
+    --diff-add-bg-inline: rgba(34, 197, 94, 0.36);
+    --diff-del-bg: rgba(239, 68, 68, 0.16);
+    --diff-del-bg-inline: rgba(239, 68, 68, 0.36);
+    --diff-mod-bg: rgba(245, 158, 11, 0.16);
+
+    --tooltip-bg: #ffffff;
+    --tooltip-fg: #000000;
+
+    --btn-primary-bg: #38bdf8;
+    --btn-primary-fg: #020617;
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+  }
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+}
+
+/* Hide scrollbars while preserving scroll behavior */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Theme-aware custom tooltips (dark in light mode, light in dark mode) */
+[data-tooltip] {
+  position: relative;
+}
+[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%) translateY(2px);
+  background-color: var(--tooltip-bg);
+  color: var(--tooltip-fg);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  padding: 5px 8px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 60;
+  transition: opacity 120ms ease, transform 120ms ease;
+}
+[data-tooltip][data-tooltip-pos="bottom"]::after {
+  bottom: auto;
+  top: calc(100% + 6px);
+  transform: translateX(-50%) translateY(-2px);
+}
+[data-tooltip]:hover::after,
+[data-tooltip]:focus-visible::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}

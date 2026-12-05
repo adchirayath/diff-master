@@ -1,0 +1,32 @@
+appId: com.diffmaster.app
+productName: DiffMaster
+copyright: Copyright © 2026 DiffMaster
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+extraResources:
+  - from: build/icon.ico
+    to: icon.ico
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: DiffMaster
+  artifactName: DiffMaster-Setup.exe
+portable:
+  artifactName: DiffMaster-Portable.exe

@@ -1,0 +1,24 @@
+{
+  "appName": "DiffMaster",
+  "version": "1.2.0",
+  "environment": "production",
+  "features": {
+    "autoSave": true,
+    "darkMode": true,
+    "maxFileSizeMb": 25,
+    "workerThreads": true
+  },
+  "supportedFormats": [
+    "txt",
+    "md",
+    "json",
+    "ts",
+    "yaml",
+    "csv"
+  ],
+  "maintainer": {
+    "name": "Alex",
+    "role": "Lead Developer",
+    "team": "Core Tools"
+  }
+}
