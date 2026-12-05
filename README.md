@@ -4,6 +4,9 @@
 
 DiffMaster is an offline-first **Text, Code, JSON & File Comparison Tool** available as both a modern **Web Application** and a **Windows Desktop Application (`.exe`)**. Both versions share the same React + TypeScript codebase and local comparison engine—zero data ever leaves your device.
 
+- **Live Web App:** https://adchirayath.github.io/diff-master/
+- **Windows Desktop Releases:** https://github.com/adchirayath/diff-master/releases/latest (`DiffMaster-Setup.exe` & `DiffMaster-Portable.exe`)
+
 ---
 
 ## Features
